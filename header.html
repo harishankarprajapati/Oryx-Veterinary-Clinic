@@ -1,0 +1,174 @@
+<!-- top -->
+<div class="container-fluid sectoherdbg">
+  <div class="container">
+    <div class="row m-0 align-items-center">
+      <div class="col-md-6">
+        <p class="sectophertext">
+          <a>Free Shipping & Returns!</a>
+          <a href="#">Contact us</a>
+          <a href="">FAQ</a>
+        </p>
+      </div>
+      <div class="col-md-6 secmobbg2">
+        <div class="secdbg">
+          <div class="staricbg">
+            <span class="label">5 Stars Reviews</span>
+            <span class="stars">★★★★★</span>
+          </div>
+
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div class="container-fluid py-0 sec-menu-bgg">
+  <div class="sec-space-left-right-nav">
+    <nav class="navbar navbar-expand-xl navbar-dark">
+      <div class="container-fluid secwhitpad align-items-center">
+        <a href="index.html" class="navbar-brand logosec">
+          <img class="img-fluid" src="images/main-logo.png" alt="">
+        </a>
+
+        <!-- NAV TOGGLER -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarOffcanvas">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="offcanvas offcanvas-end sec-togle-bg" id="navbarOffcanvas">
+          <div class="offcanvas-header">
+            <button type="button" class="btn-close btn-close-white text-reset" data-bs-dismiss="offcanvas"></button>
+          </div>
+
+          <div class="offcanvas-body">
+            <div class="navbar-nav justify-content-start align-items-center flex-grow-1 pe-3">
+              <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link px-3 headermenusec" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-3 headermenusec" href="#">Shop</a></li>
+                <li class="nav-item"><a class="nav-link px-3 headermenusec" href="#">Services</a></li>
+                <li class="nav-item"><a class="nav-link px-3 headermenusec" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link px-3 headermenusec" href="#">Store Locator</a></li>
+                <li class="nav-item"><a class="nav-link px-3 headermenusec" href="#">Help</a></li>
+              </ul>
+            </div>
+
+            <!-- Desktop Icons -->
+            <div class="seccaetbg d-none d-xl-flex">
+
+              <!-- Search Box -->
+              <div class="search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Search for products...">
+              </div>
+
+              <!-- User -->
+              <div class="icon-btn">
+                <i class="bi bi-person-fill"></i>
+              </div>
+
+              <!-- Cart -->
+              <div class="icon-btn cart-icon">
+                <i class="bi bi-bag-fill"></i>
+                <span class="badge">0</span>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </nav>
+
+
+    <!-- MOBILE BOTTOM BAR -->
+    <div class="mobile-bottom-bar d-xl-none">
+      <div class="mob-item" id="openSearchMobile">
+        <i class="bi bi-search"></i>
+        <span>Search</span>
+      </div>
+
+      <div class="mob-item">
+         <a href="#">
+        <i class="bi bi-person"></i>
+        <span>Account</span>
+        </a>
+      </div>
+
+      <div class="mob-item">
+        <a href="#">
+        <i class="bi bi-bag"></i>
+        <span>Cart</span>
+        <b class="mob-badge">0</b>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- 📌 MOBILE SEARCH OVERLAY -->
+<!-- <div id="searchOverlay" class="search-overlay">
+  <div class="search-box">
+    <input type="text" placeholder="Search products..." id="mobileSearchInput">
+    <button id="closeSearch" class="close-btn">&times;</button>
+  </div>
+</div> -->
+
+
+<!-- wharshapp -->
+<!-- <div class="floating_btn">
+  <a target="_blank" href="https://wa.me/+91 1234567890">
+    <div class="contact_icon">
+      <i class="fa-brands fa-whatsapp "></i>
+    </div>
+  </a>
+  <p class="text_icon">Talk to us?</p>
+</div> -->
+
+
+<!-- Back to top button -->
+<!-- <a id="button"></a> -->
+<!-- Back to top -->
+
+
+<script>
+  var btn = $('#button');
+
+  $(window).scroll(function () {
+    if ($(window).scrollTop() > 300) {
+      btn.addClass('show');
+    } else {
+      btn.removeClass('show');
+    }
+  });
+
+  btn.on('click', function (e) {
+    e.preventDefault();
+    $('html, body').animate({ scrollTop: 0 }, '300');
+  });
+
+
+  /* ------------------------------------
+     MOBILE SEARCH OVERLAY JS
+  ------------------------------------- */
+
+  // Open search
+  document.getElementById("openSearchMobile").addEventListener("click", function () {
+    document.getElementById("searchOverlay").classList.add("show");
+  });
+
+  // Close search
+  document.getElementById("closeSearch").addEventListener("click", function () {
+    document.getElementById("searchOverlay").classList.remove("show");
+  });
+  
+</script>
